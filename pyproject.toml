@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=77.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dailysoaps"
+version = "0.0.1"
+description = "Preserving global television heritage - serials, daily soaps, actors, characters, episodes and broadcasters in Python."
+readme = "README.md"
+requires-python = ">=3.8"
+license = "GPL-3.0-or-later"
+license-files = ["LICENSE"]
+authors = [{ name = "Falcon Informatics", email = "info@falconinformatics.com" }]
+keywords = ["television", "tv", "daily soaps", "serials", "tv shows", "actors", "episodes", "broadcasting", "media", "entertainment"]
+classifiers = [
+    "Development Status :: 1 - Planning",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Video",
+    "Topic :: Database",
+]
+
+[project.urls]
+Repository = "https://github.com/falconinformatics/dailysoaps"
+
+[tool.setuptools.packages.find]
+where = ["src"]
